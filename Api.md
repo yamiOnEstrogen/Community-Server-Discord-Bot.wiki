@@ -50,7 +50,7 @@ curl https://furry-api.hylia.dev/channels
 For anime forum data, use the following command:
 
 ```shell
-curl https://furry-api.hylia.dev/anime-forum
+curl https://furry-api.hylia.dev/anime-forums
 ```
 
 ### Get Level Roles
